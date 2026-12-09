@@ -1,4 +1,3 @@
-department of paintings of the louvre
 bibliothèque nationale de france
 staatliches museum schwerin
 naples national archaeological museum
@@ -6,3 +5,4 @@ russian museum
 smk — national gallery of denmark
 kunsthaus zürich
 cleveland museum of art
+bibliothèque municipale de besançon
