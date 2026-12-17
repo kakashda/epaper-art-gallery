@@ -1,4 +1,3 @@
-dormition cathedral
 kunsthistorisches museum
 van gogh museum
 khanenko museum
@@ -6,3 +5,4 @@ municipal library trier
 vysotsky monastery
 victoria and albert museum
 museo dell'opera metropolitana del duomo
+royal collection
