@@ -1,4 +1,3 @@
-municipal library trier
 vysotsky monastery
 victoria and albert museum
 museo dell'opera metropolitana del duomo
@@ -6,3 +5,4 @@ royal collection
 smk — national gallery of denmark
 andrey rublev's museum
 san trovaso
+rijksmuseum
