@@ -1,4 +1,3 @@
-royal collection
 smk — national gallery of denmark
 andrey rublev's museum
 san trovaso
@@ -6,3 +5,4 @@ rijksmuseum
 national museum of archaeology
 british library
 victoria and albert museum
+cleveland museum of art
