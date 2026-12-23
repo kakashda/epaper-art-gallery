@@ -1,4 +1,3 @@
-hermitage museum
 department of paintings of the louvre
 vatican museums
 national galleries scotland
@@ -6,3 +5,4 @@ museum of fine arts of lyon
 germanisches nationalmuseum
 smk — national gallery of denmark
 sir john soane's museum
+tate
