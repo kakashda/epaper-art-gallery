@@ -1,4 +1,3 @@
-basilica of santa maria novella
 municipal museum yves machelon
 naples national archaeological museum
 smk — national gallery of denmark
@@ -6,3 +5,4 @@ library of the monastery of san lorenzo de el escorial
 victoria and albert museum
 árni magnússon institute for icelandic studies
 palazzo vecchio
+museo del prado
